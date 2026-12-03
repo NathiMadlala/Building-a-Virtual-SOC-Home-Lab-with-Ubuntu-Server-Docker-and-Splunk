@@ -1,0 +1,2 @@
+# Building-a-Virtual-SOC-Home-Lab-with-Ubuntu-Server-Docker-and-Splunk
+This project involves building a virtual cybersecurity home lab using two VM to establish a basic (SIEM) environment.  The infrastructure consists of an Ubuntu Server VM running Docker Engine and Splunk Enterprise inside a container, alongside a Windows11 VM acting as an endpoint for generating security events and system logs.  
